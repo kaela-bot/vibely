@@ -1,0 +1,1241 @@
+[
+  {
+    "id": "your-inner-weather",
+    "title": "What’s Your Inner Weather?",
+    "category": "Personality",
+    "tag": "Self discovery",
+    "time": "3 min",
+    "description": "If your personality were a forecast, what would the sky look like?",
+    "questions": [
+      [
+        "A free afternoon appears. You…",
+        [
+          "Head somewhere new",
+          "Find a cozy corner",
+          "Call a friend",
+          "Make something just for fun"
+        ]
+      ],
+      [
+        "Pick a landscape.",
+        [
+          "A bright coastline",
+          "A quiet forest",
+          "A lively city",
+          "A mountain at sunrise"
+        ]
+      ],
+      [
+        "Your friends would call you…",
+        [
+          "Curious",
+          "Thoughtful",
+          "Warm",
+          "Imaginative"
+        ]
+      ],
+      [
+        "When plans change, you…",
+        [
+          "Turn it into an adventure",
+          "Pause and rethink",
+          "Check everyone is okay",
+          "Find a creative alternative"
+        ]
+      ],
+      [
+        "Choose a tiny joy.",
+        [
+          "A new discovery",
+          "A peaceful moment",
+          "A good conversation",
+          "A surprising idea"
+        ]
+      ]
+    ],
+    "outcomes": [
+      [
+        "Sunshine",
+        "You bring bright, open energy. You notice possibilities and help ordinary moments feel a little lighter.",
+        "☀️"
+      ],
+      [
+        "Misty Morning",
+        "You have a thoughtful, observant vibe. You appreciate calm spaces and the details others might miss.",
+        "🌫️"
+      ],
+      [
+        "Golden Hour",
+        "You make connection feel natural. Your warmth helps people feel included and understood.",
+        "🌅"
+      ],
+      [
+        "Electric Sky",
+        "Your imagination is always moving. You enjoy fresh ideas and unexpected turns.",
+        "⚡"
+      ]
+    ]
+  },
+  {
+    "id": "your-aesthetic-universe",
+    "title": "Find Your Aesthetic Universe",
+    "category": "Aesthetic",
+    "tag": "Style & mood",
+    "time": "3 min",
+    "description": "Choose the scenes, colors and little details that feel like your world.",
+    "questions": [
+      [
+        "Choose a place to spend the day.",
+        [
+          "A sunlit greenhouse",
+          "A seaside bookshop",
+          "A retro city café",
+          "A cabin under the stars"
+        ]
+      ],
+      [
+        "Pick a color mood.",
+        [
+          "Sage and cream",
+          "Blue and silver",
+          "Cherry red and warm brown",
+          "Midnight navy and gold"
+        ]
+      ],
+      [
+        "Your ideal playlist sounds…",
+        [
+          "Soft and dreamy",
+          "Indie and nostalgic",
+          "Upbeat and playful",
+          "Cinematic and atmospheric"
+        ]
+      ],
+      [
+        "Choose a keepsake.",
+        [
+          "A pressed flower",
+          "A handwritten note",
+          "A vintage camera",
+          "A tiny constellation map"
+        ]
+      ],
+      [
+        "Best kind of evening?",
+        [
+          "Golden sunlight and plants",
+          "Rain tapping on a window",
+          "Streetlights and music",
+          "A clear sky outdoors"
+        ]
+      ]
+    ],
+    "outcomes": [
+      [
+        "Soft Botanical",
+        "Gentle greens, natural textures and quiet details make your world feel grounded and fresh.",
+        "🌿"
+      ],
+      [
+        "Dreamy Coastal",
+        "Cool tones, open horizons and thoughtful little rituals define your calm, airy universe.",
+        "🌊"
+      ],
+      [
+        "Retro Pop",
+        "Playful colors and nostalgic details give your universe a lively, expressive character.",
+        "🍒"
+      ],
+      [
+        "Midnight Muse",
+        "Deep colors, cinematic moods and curious ideas make your universe feel mysterious and creative.",
+        "🌙"
+      ]
+    ]
+  },
+  {
+    "id": "which-creative-spark",
+    "title": "What’s Your Creative Spark?",
+    "category": "Personality",
+    "tag": "Creativity",
+    "time": "3 min",
+    "description": "Discover the kind of creative energy you naturally reach for.",
+    "questions": [
+      [
+        "A blank page is…",
+        [
+          "An invitation to imagine",
+          "A place to organize thoughts",
+          "A chance to experiment",
+          "A space to tell a story"
+        ]
+      ],
+      [
+        "Pick a tool.",
+        [
+          "A camera",
+          "A notebook",
+          "A music app",
+          "A box of craft supplies"
+        ]
+      ],
+      [
+        "You get inspired by…",
+        [
+          "Unexpected places",
+          "Interesting facts",
+          "Sounds and rhythm",
+          "People and stories"
+        ]
+      ],
+      [
+        "In a group project, you tend to…",
+        [
+          "Pitch bold ideas",
+          "Make a clear plan",
+          "Try different approaches",
+          "Shape the final story"
+        ]
+      ],
+      [
+        "Choose a mini challenge.",
+        [
+          "Capture a beautiful detail",
+          "Write a tiny poem",
+          "Make a short playlist",
+          "Design a fictional world"
+        ]
+      ]
+    ],
+    "outcomes": [
+      [
+        "The Visual Explorer",
+        "You think in scenes, colors and details. You enjoy noticing what makes an ordinary thing feel special.",
+        "📷"
+      ],
+      [
+        "The Thoughtful Architect",
+        "You like turning loose ideas into something clear. Structure can be a powerful creative tool.",
+        "📐"
+      ],
+      [
+        "The Curious Experimenter",
+        "You learn by trying. Your best ideas often arrive when you give yourself room to play.",
+        "🎛️"
+      ],
+      [
+        "The Story Weaver",
+        "You connect moments into meaning. Characters, memories and possibilities are your creative fuel.",
+        "📖"
+      ]
+    ]
+  },
+  {
+    "id": "your-weekend-energy",
+    "title": "What’s Your Weekend Energy?",
+    "category": "Personality",
+    "tag": "Lifestyle",
+    "time": "2 min",
+    "description": "A tiny quiz to find the weekend rhythm that sounds most like you.",
+    "questions": [
+      [
+        "Saturday morning starts with…",
+        [
+          "A spontaneous plan",
+          "A slow breakfast",
+          "A message to friends",
+          "A personal project"
+        ]
+      ],
+      [
+        "Choose an outing.",
+        [
+          "Explore a new place",
+          "Visit a quiet café",
+          "Go somewhere lively together",
+          "Browse a creative market"
+        ]
+      ],
+      [
+        "Your perfect pace is…",
+        [
+          "Flexible",
+          "Unhurried",
+          "Social",
+          "Purposeful"
+        ]
+      ],
+      [
+        "Pick a weekend essential.",
+        [
+          "Comfy shoes",
+          "A favorite book",
+          "A camera",
+          "A notebook"
+        ]
+      ],
+      [
+        "Sunday evening feels best with…",
+        [
+          "A story to tell",
+          "A peaceful reset",
+          "A shared meal",
+          "A finished little project"
+        ]
+      ]
+    ],
+    "outcomes": [
+      [
+        "The Roamer",
+        "You like a little discovery in your days. A change of scenery can make a weekend memorable.",
+        "🧭"
+      ],
+      [
+        "The Slow Living Soul",
+        "You value breathing room and small rituals. A good weekend does not need a packed schedule.",
+        "☕"
+      ],
+      [
+        "The Connector",
+        "Shared moments are your favorite souvenirs. You enjoy making time for people and good conversations.",
+        "🫶"
+      ],
+      [
+        "The Maker",
+        "You feel good when you create, learn or finish something small. Your weekend has a satisfying sense of progress.",
+        "🧩"
+      ]
+    ]
+  },
+  {
+    "id": "fantasy-quest-role",
+    "title": "Your Role in a Fantasy Quest",
+    "category": "Fantasy",
+    "tag": "Adventure",
+    "time": "3 min",
+    "description": "Every legendary team needs different strengths. Which role would you bring?",
+    "questions": [
+      [
+        "The map ends at an unknown path. You…",
+        [
+          "Scout ahead",
+          "Study the symbols",
+          "Keep the team together",
+          "Look for another route"
+        ]
+      ],
+      [
+        "Choose a magical companion.",
+        [
+          "A swift hawk",
+          "A wise little owl",
+          "A loyal fox",
+          "A glowing firefly"
+        ]
+      ],
+      [
+        "Your strongest quest skill is…",
+        [
+          "Bravery",
+          "Insight",
+          "Empathy",
+          "Inventiveness"
+        ]
+      ],
+      [
+        "The team finds a locked ancient door. You…",
+        [
+          "Search the surroundings",
+          "Read the inscriptions",
+          "Ask what everyone thinks",
+          "Try an unusual solution"
+        ]
+      ],
+      [
+        "Choose a quest token.",
+        [
+          "A compass",
+          "A crystal lens",
+          "A woven charm",
+          "A curious key"
+        ]
+      ]
+    ],
+    "outcomes": [
+      [
+        "Pathfinder",
+        "You are drawn to discovery and forward motion. Your team benefits from your willingness to explore.",
+        "🧭"
+      ],
+      [
+        "Lorekeeper",
+        "You look for patterns and meaning. Your careful thinking helps the team understand the bigger picture.",
+        "📜"
+      ],
+      [
+        "Heartkeeper",
+        "You notice how people are doing and help the group stay connected through challenges.",
+        "🦊"
+      ],
+      [
+        "Tinkerer",
+        "You enjoy unusual solutions and creative experiments. You see possibilities where others see obstacles.",
+        "🔑"
+      ]
+    ]
+  },
+  {
+    "id": "your-study-vibe",
+    "title": "What’s Your Study Vibe?",
+    "category": "Knowledge",
+    "tag": "Learning preferences",
+    "time": "3 min",
+    "description": "Explore the study environment and routines you might enjoy. Not a test of ability.",
+    "questions": [
+      [
+        "A new topic makes more sense when you…",
+        [
+          "See a diagram",
+          "Read a clear explanation",
+          "Talk it through",
+          "Try an example"
+        ]
+      ],
+      [
+        "Your ideal study spot is…",
+        [
+          "A tidy desk",
+          "A quiet library",
+          "A study group table",
+          "A flexible cozy corner"
+        ]
+      ],
+      [
+        "For a big task, you prefer…",
+        [
+          "A visual checklist",
+          "A written plan",
+          "A shared discussion",
+          "Small experiments"
+        ]
+      ],
+      [
+        "A useful break is…",
+        [
+          "A short walk",
+          "A quiet reset",
+          "A quick chat",
+          "A creative doodle"
+        ]
+      ],
+      [
+        "Pick a study companion.",
+        [
+          "Color-coded notes",
+          "A good reference book",
+          "A supportive friend",
+          "Practice questions"
+        ]
+      ]
+    ],
+    "outcomes": [
+      [
+        "Visual Mapper",
+        "You may enjoy diagrams, timelines and visual summaries when exploring a new topic.",
+        "🗺️"
+      ],
+      [
+        "Quiet Deep-Diver",
+        "You may prefer focused reading and a calm environment to think things through.",
+        "📚"
+      ],
+      [
+        "Conversation Builder",
+        "Talking through ideas can help you test what you understand and discover new questions.",
+        "💬"
+      ],
+      [
+        "Hands-on Explorer",
+        "Examples and small practice activities may help you turn ideas into something concrete.",
+        "🧪"
+      ]
+    ]
+  },
+  {
+    "id": "choose-your-magic-element",
+    "title": "Choose Your Magic Element",
+    "category": "Fantasy",
+    "tag": "Fantasy",
+    "time": "2 min",
+    "description": "A playful fantasy match based on the choices you make.",
+    "questions": [
+      [
+        "Choose a magical place.",
+        [
+          "A cliff above the sea",
+          "A garden of glowing flowers",
+          "A warm volcanic cave",
+          "A tower in the clouds"
+        ]
+      ],
+      [
+        "What would you protect?",
+        [
+          "Freedom",
+          "Growth",
+          "Courage",
+          "Knowledge"
+        ]
+      ],
+      [
+        "Pick a companion.",
+        [
+          "A sea dragon",
+          "A mossy spirit",
+          "A tiny ember bird",
+          "A cloud fox"
+        ]
+      ],
+      [
+        "Your magic would help people by…",
+        [
+          "Opening new paths",
+          "Restoring balance",
+          "Giving them courage",
+          "Revealing hidden clues"
+        ]
+      ],
+      [
+        "Choose a symbol.",
+        [
+          "A wave",
+          "A leaf",
+          "A flame",
+          "A star"
+        ]
+      ]
+    ],
+    "outcomes": [
+      [
+        "Water",
+        "Adaptable and curious, you flow around obstacles and look for new perspectives.",
+        "💧"
+      ],
+      [
+        "Earth",
+        "Steady and patient, you value growth, care and strong foundations.",
+        "🌱"
+      ],
+      [
+        "Fire",
+        "Bold and energetic, you bring momentum and enthusiasm to new ideas.",
+        "🔥"
+      ],
+      [
+        "Air",
+        "Open-minded and imaginative, you are drawn to questions and possibilities.",
+        "🌬️"
+      ]
+    ]
+  },
+  {
+    "id": "your-perfect-reading-world",
+    "title": "Your Perfect Reading World",
+    "category": "Aesthetic",
+    "tag": "Books & mood",
+    "time": "2 min",
+    "description": "Find the fictional atmosphere you’d happily get lost in.",
+    "questions": [
+      [
+        "Choose a doorway.",
+        [
+          "A hidden garden gate",
+          "A lighthouse door",
+          "A train compartment",
+          "A library staircase"
+        ]
+      ],
+      [
+        "What should the story include?",
+        [
+          "A gentle mystery",
+          "A faraway journey",
+          "A clever puzzle",
+          "A magical discovery"
+        ]
+      ],
+      [
+        "Pick a sound.",
+        [
+          "Birdsong",
+          "Ocean waves",
+          "Train wheels",
+          "Turning pages"
+        ]
+      ],
+      [
+        "Choose a drink for reading.",
+        [
+          "Herbal tea",
+          "Iced lemonade",
+          "Hot chocolate",
+          "Coffee or cocoa"
+        ]
+      ],
+      [
+        "Your ideal ending feels…",
+        [
+          "Hopeful",
+          "Bittersweet but warm",
+          "Surprising",
+          "Wonder-filled"
+        ]
+      ]
+    ],
+    "outcomes": [
+      [
+        "Secret Garden",
+        "You love gentle wonder, hidden details and places that feel full of possibility.",
+        "🌼"
+      ],
+      [
+        "Coastal Mystery",
+        "You enjoy atmosphere, thoughtful clues and the feeling of a horizon waiting to be explored.",
+        "🗝️"
+      ],
+      [
+        "The Great Journey",
+        "You are drawn to movement, new places and stories that unfold one discovery at a time.",
+        "🚂"
+      ],
+      [
+        "Library of Wonders",
+        "You enjoy ideas, puzzles and worlds that reward a curious mind.",
+        "✨"
+      ]
+    ]
+  },
+  {
+    "id": "what-kind-of-friend-energy",
+    "title": "What Kind of Friend Energy Do You Bring?",
+    "category": "Personality",
+    "tag": "Friendship",
+    "time": "3 min",
+    "description": "A lighthearted look at the positive energy you often bring to a group.",
+    "questions": [
+      [
+        "A friend has a rough day. You…",
+        [
+          "Suggest a fun distraction",
+          "Listen carefully",
+          "Make them laugh",
+          "Help with a practical task"
+        ]
+      ],
+      [
+        "Group plans need a spark. You…",
+        [
+          "Suggest somewhere new",
+          "Check what everyone wants",
+          "Bring the jokes",
+          "Organize the details"
+        ]
+      ],
+      [
+        "Choose a group activity.",
+        [
+          "A mini adventure",
+          "A long conversation",
+          "A game night",
+          "A creative project"
+        ]
+      ],
+      [
+        "Your best group moment is…",
+        [
+          "Trying something new",
+          "Feeling understood",
+          "Laughing together",
+          "Making something happen"
+        ]
+      ],
+      [
+        "Pick a tiny superpower.",
+        [
+          "Finding hidden gems",
+          "Remembering little details",
+          "Lifting the mood",
+          "Making plans work"
+        ]
+      ]
+    ],
+    "outcomes": [
+      [
+        "Adventure Starter",
+        "You often bring curiosity and momentum, helping a group try something different.",
+        "🧭"
+      ],
+      [
+        "Gentle Listener",
+        "You value thoughtful conversations and making space for people to share.",
+        "🌷"
+      ],
+      [
+        "Mood Lifter",
+        "You bring playfulness and humor that can make shared moments feel lighter.",
+        "🎈"
+      ],
+      [
+        "Reliable Planner",
+        "You enjoy helping ideas become real plans and making sure details are considered.",
+        "📌"
+      ]
+    ]
+  },
+  {
+    "id": "your-digital-creative-type",
+    "title": "Your Digital Creative Type",
+    "category": "Knowledge",
+    "tag": "Digital creativity",
+    "time": "3 min",
+    "description": "Which kind of digital project would you be excited to make?",
+    "questions": [
+      [
+        "Pick a blank canvas.",
+        [
+          "A photo timeline",
+          "A useful mini website",
+          "A short video story",
+          "An interactive game"
+        ]
+      ],
+      [
+        "What sounds most satisfying?",
+        [
+          "Capturing a mood",
+          "Solving a problem",
+          "Editing a sequence",
+          "Building an experience"
+        ]
+      ],
+      [
+        "Choose a superpower.",
+        [
+          "An eye for detail",
+          "Clear logic",
+          "Perfect timing",
+          "Inventive systems"
+        ]
+      ],
+      [
+        "Your project starts with…",
+        [
+          "A visual reference",
+          "A simple sketch",
+          "A soundtrack",
+          "A fun rule"
+        ]
+      ],
+      [
+        "Choose a finish line.",
+        [
+          "A beautiful gallery",
+          "A working tool",
+          "A polished short film",
+          "A playable prototype"
+        ]
+      ]
+    ],
+    "outcomes": [
+      [
+        "Visual Curator",
+        "You enjoy shaping images and details into a cohesive visual story.",
+        "🖼️"
+      ],
+      [
+        "Useful Builder",
+        "You like making things that solve a clear problem and feel satisfying to use.",
+        "🛠️"
+      ],
+      [
+        "Story Editor",
+        "You think about pacing, mood and how separate moments become a story.",
+        "🎬"
+      ],
+      [
+        "Playful Prototyper",
+        "You enjoy rules, interactions and testing how an idea works in practice.",
+        "🎮"
+      ]
+    ]
+  },
+  {
+    "id": "pick-your-cozy-corner",
+    "title": "Design Your Cozy Corner",
+    "category": "Aesthetic",
+    "tag": "Cozy mood",
+    "time": "2 min",
+    "description": "Build a little imaginary space that matches your kind of comfort.",
+    "questions": [
+      [
+        "Choose the light.",
+        [
+          "Morning sunlight",
+          "Rainy window light",
+          "Warm lamp glow",
+          "Fairy lights"
+        ]
+      ],
+      [
+        "Pick a texture.",
+        [
+          "Linen",
+          "Soft knit",
+          "Wood",
+          "Velvet"
+        ]
+      ],
+      [
+        "Choose a view.",
+        [
+          "Plants and flowers",
+          "A quiet street",
+          "A bookshelf",
+          "A starry sky"
+        ]
+      ],
+      [
+        "What’s playing?",
+        [
+          "Acoustic music",
+          "Rain sounds",
+          "A favorite playlist",
+          "Silence"
+        ]
+      ],
+      [
+        "One finishing touch?",
+        [
+          "Fresh flowers",
+          "A warm mug",
+          "A framed print",
+          "A soft blanket"
+        ]
+      ]
+    ],
+    "outcomes": [
+      [
+        "Sunlit Nook",
+        "Fresh light, natural textures and simple details make your ideal corner feel open and calm.",
+        "🌞"
+      ],
+      [
+        "Rainy Day Hideaway",
+        "You enjoy a peaceful atmosphere where you can slow down and focus on one thing at a time.",
+        "🌧️"
+      ],
+      [
+        "Warm Reading Den",
+        "Books, wood and soft light create a familiar space for curiosity and comfort.",
+        "📚"
+      ],
+      [
+        "Starlit Hideout",
+        "You like a little atmosphere and imagination in your surroundings.",
+        "🌌"
+      ]
+    ]
+  },
+  {
+    "id": "which-explorer-are-you",
+    "title": "Which Explorer Are You?",
+    "category": "Fantasy",
+    "tag": "Adventure",
+    "time": "3 min",
+    "description": "Your curiosity points toward a particular kind of adventure.",
+    "questions": [
+      [
+        "A new world opens. You look for…",
+        [
+          "Unmapped trails",
+          "Ancient stories",
+          "Friendly faces",
+          "Strange inventions"
+        ]
+      ],
+      [
+        "Choose a travel tool.",
+        [
+          "A compass",
+          "A journal",
+          "A map of local places",
+          "A multi-tool"
+        ]
+      ],
+      [
+        "Your favorite discovery is…",
+        [
+          "A hidden viewpoint",
+          "A forgotten detail",
+          "A new community",
+          "A clever solution"
+        ]
+      ],
+      [
+        "Choose a travel companion.",
+        [
+          "A quick-footed bird",
+          "A tiny book spirit",
+          "A cheerful guide",
+          "A clockwork beetle"
+        ]
+      ],
+      [
+        "What do you bring home?",
+        [
+          "A new route",
+          "A story",
+          "A connection",
+          "A useful idea"
+        ]
+      ]
+    ],
+    "outcomes": [
+      [
+        "Trailblazer",
+        "You are excited by new routes and the feeling of discovering what lies beyond the familiar.",
+        "🥾"
+      ],
+      [
+        "Time Collector",
+        "You are drawn to history, details and the stories that places hold.",
+        "⌛"
+      ],
+      [
+        "People Pathfinder",
+        "You discover the world through conversations, shared experiences and community.",
+        "🤝"
+      ],
+      [
+        "Wonder Engineer",
+        "You are curious about how things work and enjoy finding clever ways forward.",
+        "⚙️"
+      ]
+    ]
+  },
+  {
+    "id": "your-ideal-creative-space",
+    "title": "Your Ideal Creative Space",
+    "category": "Aesthetic",
+    "tag": "Inspiration",
+    "time": "2 min",
+    "description": "Choose the setting that would help your ideas feel at home.",
+    "questions": [
+      [
+        "Pick a workspace.",
+        [
+          "A bright studio",
+          "A quiet desk by a window",
+          "A lively shared room",
+          "A flexible outdoor spot"
+        ]
+      ],
+      [
+        "Choose a palette.",
+        [
+          "Cream and green",
+          "Blue and gray",
+          "Coral and yellow",
+          "Earth tones"
+        ]
+      ],
+      [
+        "Your desk has…",
+        [
+          "Plants and sketches",
+          "Books and notes",
+          "Photos and music",
+          "Tools and materials"
+        ]
+      ],
+      [
+        "Best background sound?",
+        [
+          "Soft instrumental",
+          "Rain",
+          "Friendly chatter",
+          "Outdoor sounds"
+        ]
+      ],
+      [
+        "You start creating when…",
+        [
+          "The mood feels right",
+          "The plan is clear",
+          "You can bounce ideas around",
+          "You can experiment"
+        ]
+      ]
+    ],
+    "outcomes": [
+      [
+        "Open Studio",
+        "You like room to move, visual inspiration and a bright atmosphere.",
+        "🪴"
+      ],
+      [
+        "Quiet Window Desk",
+        "You enjoy calm surroundings and space to focus on one idea.",
+        "🪟"
+      ],
+      [
+        "Creative Commons",
+        "You get energy from shared ideas, conversation and collaboration.",
+        "🎨"
+      ],
+      [
+        "Outdoor Workshop",
+        "You like flexible spaces and the freedom to experiment in different ways.",
+        "🌳"
+      ]
+    ]
+  },
+  {
+    "id": "tiny-knowledge-challenge",
+    "title": "The Tiny Knowledge Challenge",
+    "category": "Knowledge",
+    "tag": "Quick quiz",
+    "time": "2 min",
+    "description": "Five quick general-knowledge questions. How many can you get right?",
+    "mode": "knowledge",
+    "questions": [
+      [
+        "Which planet is known for its prominent rings?",
+        [
+          "Mars",
+          "Saturn",
+          "Venus",
+          "Mercury"
+        ],
+        1
+      ],
+      [
+        "What is the largest ocean on Earth?",
+        [
+          "Atlantic",
+          "Indian",
+          "Arctic",
+          "Pacific"
+        ],
+        3
+      ],
+      [
+        "How many sides does a hexagon have?",
+        [
+          "Five",
+          "Six",
+          "Seven",
+          "Eight"
+        ],
+        1
+      ],
+      [
+        "Which instrument usually has 88 keys?",
+        [
+          "Violin",
+          "Flute",
+          "Piano",
+          "Trumpet"
+        ],
+        2
+      ],
+      [
+        "What do bees collect from flowers?",
+        [
+          "Nectar",
+          "Sand",
+          "Dew only",
+          "Seeds"
+        ],
+        0
+      ]
+    ],
+    "outcomes": [
+      [
+        "Curious Beginner",
+        "Every question is a chance to learn something new. Keep that curiosity going!",
+        "🌱",
+        0,
+        1
+      ],
+      [
+        "Bright Explorer",
+        "You picked up several facts along the way. Nice work!",
+        "🔎",
+        2,
+        3
+      ],
+      [
+        "Knowledge Spark",
+        "You know your way around a mix of topics. Great result!",
+        "✨",
+        4,
+        5
+      ]
+    ]
+  },
+  {
+    "id": "world-of-colors",
+    "title": "What Color Story Fits Your Mood?",
+    "category": "Aesthetic",
+    "tag": "Color mood",
+    "time": "2 min",
+    "description": "A playful color palette match inspired by your choices.",
+    "questions": [
+      [
+        "Choose a sky.",
+        [
+          "Clear blue",
+          "Peach sunset",
+          "Cloudy silver",
+          "Deep violet"
+        ]
+      ],
+      [
+        "Pick a flower.",
+        [
+          "Blue hydrangea",
+          "Orange tulip",
+          "White camellia",
+          "Purple iris"
+        ]
+      ],
+      [
+        "Your ideal soundtrack feels…",
+        [
+          "Fresh",
+          "Warm",
+          "Calm",
+          "Dreamlike"
+        ]
+      ],
+      [
+        "Choose a material.",
+        [
+          "Glass",
+          "Ceramic",
+          "Stone",
+          "Silk"
+        ]
+      ],
+      [
+        "Pick a word.",
+        [
+          "Clarity",
+          "Joy",
+          "Stillness",
+          "Wonder"
+        ]
+      ]
+    ],
+    "outcomes": [
+      [
+        "Clear Blue",
+        "Fresh, open and quietly optimistic. Your palette feels like a new page.",
+        "🩵"
+      ],
+      [
+        "Peach Glow",
+        "Warm, lively and welcoming. Your palette brings a little sunshine with it.",
+        "🍑"
+      ],
+      [
+        "Silver Quiet",
+        "Balanced and understated. Your palette leaves room for calm and clarity.",
+        "🩶"
+      ],
+      [
+        "Violet Dream",
+        "Imaginative and atmospheric. Your palette makes everyday moments feel a little magical.",
+        "💜"
+      ]
+    ]
+  },
+  {
+    "id": "your-mini-mystery-style",
+    "title": "How Would You Solve a Mini Mystery?",
+    "category": "Knowledge",
+    "tag": "Problem solving",
+    "time": "3 min",
+    "description": "A fictional, low-stakes mystery reveals your favorite problem-solving approach.",
+    "questions": [
+      [
+        "A note has an unusual symbol. You…",
+        [
+          "Look for a pattern",
+          "Check the context",
+          "Ask what others noticed",
+          "Try a creative interpretation"
+        ]
+      ],
+      [
+        "Choose a clue.",
+        [
+          "A sequence of numbers",
+          "An old postcard",
+          "A witness's memory",
+          "A strange drawing"
+        ]
+      ],
+      [
+        "Your first move is…",
+        [
+          "Sort the evidence",
+          "Read everything carefully",
+          "Compare observations",
+          "Test a theory"
+        ]
+      ],
+      [
+        "A clue does not fit. You…",
+        [
+          "Recheck the pattern",
+          "Review the details",
+          "Hear another viewpoint",
+          "Try a new angle"
+        ]
+      ],
+      [
+        "Choose your detective notebook.",
+        [
+          "A grid of clues",
+          "A detailed journal",
+          "A shared board",
+          "A sketchbook"
+        ]
+      ]
+    ],
+    "outcomes": [
+      [
+        "Pattern Finder",
+        "You enjoy spotting connections and arranging information until a bigger picture appears.",
+        "🔍"
+      ],
+      [
+        "Detail Keeper",
+        "You prefer careful reading and context before jumping to a conclusion.",
+        "📓"
+      ],
+      [
+        "Team Investigator",
+        "You value different viewpoints and enjoy combining what people notice.",
+        "🧩"
+      ],
+      [
+        "Creative Theorist",
+        "You are open to unusual explanations and like testing fresh possibilities.",
+        "💡"
+      ]
+    ]
+  }
+]
